@@ -28,9 +28,12 @@ It is possible that the game will require more assets from the store. All assets
 #### Version 0.1
 - [x] Main Menu
 - [ ] Game scene with different game modes:
-	- [ ] Kanji to Pronunciation to Meaning
-	- [ ] Meaning to Pronunciation
-	- [ ] Meaning to Kanji
+	- [ ] Kanji to Pronunciation - Typing text
+	- [ ] Kanji to Meaning - Choose from 4
+	- [ ] Meaning to Pronunciation - Choose from 4
+	- [ ] Meaning to Pronunciation - Typing text
+	- [ ] Meaning to Kanji - Choose from 4
+	- [ ] Meaning to Kanji - Typing text
 	- [ ] Random
 - [ ] Save scores
 - [ ] Add all words from book 1 (more vocabulary will be included while developing)
